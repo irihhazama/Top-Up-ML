@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top Up Diamond Mobile Legends</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 480px;
+      margin: 40px auto;
+      background: #020617;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+    h1 {
+      text-align: center;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+    p {
+      text-align: center;
+      font-size: 14px;
+      color: #cbd5f5;
+    }
+    label {
+      display: block;
+      margin-top: 14px;
+      font-size: 14px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+    }
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: #38bdf8;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>TOP UP MLBB</h1>
+    <p>Diamond Mobile Legends • Aman & Cepat</p><label>User ID</label>
+<input type="text" id="userid" placeholder="Contoh: 12345678" />
+
+<label>Server</label>
+<input type="text" id="server" placeholder="Contoh: 1234" />
+
+<label>Pilih Diamond</label>
+<select id="diamond">
+  <option>86 Diamond</option>
+  <option>172 Diamond</option>
+  <option>257 Diamond</option>
+  <option>344 Diamond</option>
+  <option>514 Diamond</option>
+  <option>Starlight</option>
+</select>
+
+<button onclick="orderWA()">Pesan via WhatsApp</button>
+
+<footer>
+  © 2026 Top Up MLBB
+</footer>
+
+  </div>  <script>
+    function orderWA() {
+      const id = document.getElementById('userid').value;
+      const server = document.getElementById('server').value;
+      const diamond = document.getElementById('diamond').value;
+
+      const text = `Halo admin, saya mau top up Diamond MLBB.%0AUser ID: ${id}%0AServer: ${server}%0APaket: ${diamond}`;
+      const wa = 'https://wa.me/6285213007054?text=' + text;
+      window.open(wa, '_blank');
+    }
+  </script></body>
+</html>
